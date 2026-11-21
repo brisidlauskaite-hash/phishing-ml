@@ -1,0 +1,28 @@
+{
+  "random_state": 42,
+  "stratified_by": "label",
+  "train": {
+    "rows": 2133,
+    "label_counts": {
+      "0": 1047,
+      "1": 1086
+    },
+    "phishing_share": 0.5091
+  },
+  "val": {
+    "rows": 458,
+    "label_counts": {
+      "0": 225,
+      "1": 233
+    },
+    "phishing_share": 0.5087
+  },
+  "test": {
+    "rows": 458,
+    "label_counts": {
+      "0": 225,
+      "1": 233
+    },
+    "phishing_share": 0.5087
+  }
+}

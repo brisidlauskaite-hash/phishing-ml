@@ -1,0 +1,101 @@
+{
+  "hardware": {
+    "platform": "macOS-10.16-x86_64-i386-64bit",
+    "processor": "i386",
+    "python_version": "3.9.13",
+    "device": "CPU"
+  },
+  "random_state": 42,
+  "tfidf_params": {
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "lowercase": true,
+    "vocab_size": 10000
+  },
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9934,
+      "precision": 0.9915,
+      "recall": 0.9957,
+      "f1": 0.9936,
+      "confusion_matrix": [
+        [
+          223,
+          2
+        ],
+        [
+          1,
+          232
+        ]
+      ],
+      "train_time_sec": 1.2393,
+      "inference_ms_per_email": 0.3296,
+      "benchmark_sample_count": 1000
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.9934,
+      "precision": 0.9915,
+      "recall": 0.9957,
+      "f1": 0.9936,
+      "confusion_matrix": [
+        [
+          223,
+          2
+        ],
+        [
+          1,
+          232
+        ]
+      ],
+      "train_time_sec": 1.2333,
+      "inference_ms_per_email": 0.292,
+      "benchmark_sample_count": 1000
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9869,
+      "precision": 0.9789,
+      "recall": 0.9957,
+      "f1": 0.9872,
+      "confusion_matrix": [
+        [
+          220,
+          5
+        ],
+        [
+          1,
+          232
+        ]
+      ],
+      "train_time_sec": 1.6693,
+      "inference_ms_per_email": 0.3477,
+      "benchmark_sample_count": 1000
+    },
+    {
+      "model": "Naive Bayes",
+      "accuracy": 0.9934,
+      "precision": 0.9915,
+      "recall": 0.9957,
+      "f1": 0.9936,
+      "confusion_matrix": [
+        [
+          223,
+          2
+        ],
+        [
+          1,
+          232
+        ]
+      ],
+      "train_time_sec": 1.2215,
+      "inference_ms_per_email": 0.319,
+      "benchmark_sample_count": 1000
+    }
+  ]
+}

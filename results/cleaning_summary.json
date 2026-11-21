@@ -1,0 +1,12 @@
+{
+  "raw_rows": 3065,
+  "truncated_texts": 56,
+  "removed_empty_or_short": 0,
+  "removed_conflicting_labels": 0,
+  "removed_duplicates": 16,
+  "clean_rows": 3049,
+  "label_counts": {
+    "1": 1552,
+    "0": 1497
+  }
+}
