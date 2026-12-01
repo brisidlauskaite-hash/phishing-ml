@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,tn,fp,fn,tp,train_seconds,ms_per_email
+distilbert,0.9913,0.9914,0.9914,0.9914,223,2,2,231,2051.64,278.019

@@ -33,8 +33,8 @@
           232
         ]
       ],
-      "train_time_sec": 1.2393,
-      "inference_ms_per_email": 0.3296,
+      "train_time_sec": 1.1583,
+      "inference_ms_per_email": 0.2849,
       "benchmark_sample_count": 1000
     },
     {
@@ -53,28 +53,28 @@
           232
         ]
       ],
-      "train_time_sec": 1.2333,
-      "inference_ms_per_email": 0.292,
+      "train_time_sec": 1.1519,
+      "inference_ms_per_email": 0.3082,
       "benchmark_sample_count": 1000
     },
     {
       "model": "Random Forest",
-      "accuracy": 0.9869,
-      "precision": 0.9789,
+      "accuracy": 0.9891,
+      "precision": 0.9831,
       "recall": 0.9957,
-      "f1": 0.9872,
+      "f1": 0.9893,
       "confusion_matrix": [
         [
-          220,
-          5
+          221,
+          4
         ],
         [
           1,
           232
         ]
       ],
-      "train_time_sec": 1.6693,
-      "inference_ms_per_email": 0.3477,
+      "train_time_sec": 1.5505,
+      "inference_ms_per_email": 0.3318,
       "benchmark_sample_count": 1000
     },
     {
@@ -93,8 +93,8 @@
           232
         ]
       ],
-      "train_time_sec": 1.2215,
-      "inference_ms_per_email": 0.319,
+      "train_time_sec": 1.1329,
+      "inference_ms_per_email": 0.3042,
       "benchmark_sample_count": 1000
     }
   ]

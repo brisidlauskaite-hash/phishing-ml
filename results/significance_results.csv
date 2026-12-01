@@ -1,0 +1,11 @@
+model_a,model_b,only_a_correct,only_b_correct,p_value,p_bonferroni,significant_0.05
+logistic_regression,linear_svm,0,0,1.0,1.0,False
+logistic_regression,random_forest,4,0,0.125,1.0,False
+logistic_regression,naive_bayes,0,1,1.0,1.0,False
+logistic_regression,distilbert,3,2,1.0,1.0,False
+linear_svm,random_forest,4,0,0.125,1.0,False
+linear_svm,naive_bayes,0,1,1.0,1.0,False
+linear_svm,distilbert,3,2,1.0,1.0,False
+random_forest,naive_bayes,0,5,0.0625,0.625,False
+random_forest,distilbert,2,5,0.4531,1.0,False
+naive_bayes,distilbert,3,1,0.625,1.0,False

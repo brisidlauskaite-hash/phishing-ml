@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,tn,fp,fn,tp,train_seconds,ms_per_email
+naive_bayes,0.9956,0.9915,1.0,0.9957,223,2,0,233,1.1,0.316
+logistic_regression,0.9934,0.9915,0.9957,0.9936,223,2,1,232,1.13,0.303
+linear_svm,0.9934,0.9915,0.9957,0.9936,223,2,1,232,1.14,0.295
+random_forest,0.9847,0.9748,0.9957,0.9851,219,6,1,232,3.0,0.429
